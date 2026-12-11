@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#442738"><meta name="description" content="Catálogo e controle de estoque da LUME Moda.">
+  <title>LUME Stock · Produtos</title><link rel="icon" href="/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/public-interface.css"><script type="module" src="/interface.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Pular para o conteúdo</a>
+  <div class="shell">
+    <aside class="barra"><div class="barra-top">
+      <a class="marca" href="#produtos" aria-label="LUME Stock, produtos"><img src="/marca.svg" width="40" height="40" alt=""><span>LUME <em>Stock</em></span></a>
+      <div class="rotulo-menu">ESPAÇO DE TRABALHO</div>
+      <nav aria-label="Navegação principal">
+        <a href="#produtos" data-nav="produtos"><span data-icon="tag"></span>Produtos</a>
+        <a href="#movimentacoes" data-nav="movimentacoes"><span data-icon="mov"></span>Movimentações</a>
+        <a href="#historico" data-nav="historico"><span data-icon="hist"></span>Histórico</a>
+      </nav>
+    </div><div class="marca-loja"><i>L.</i><div><strong>LUME Moda</strong><small>Loja de roupas</small></div></div></aside>
+    <div class="corpo"><div class="topline"><span>LUME Moda <b>/</b> Gestão de estoque</span><span class="tag-loja"><i></i> Estoque da loja</span></div>
+      <main id="principal" tabindex="-1">
+        <header class="destaque"><div class="destaque-texto"><p class="kicker"><i></i><span id="chapeu">CATÁLOGO DA LOJA</span></p><h1 id="titulo">Produtos</h1><p id="subtitulo">Consulte as peças por código e acompanhe o saldo de cada variação.</p></div>
+          <svg class="etiqueta-arte" viewBox="0 0 205 110" aria-hidden="true"><g transform="rotate(-12 120 55)" fill="none"><path d="M42 48c30-30 41-3 58-19s8-29-3-22c-9 7 1 23 17 25" stroke="#a38b95" stroke-width="1.4"/><path d="M95 27h62l17 20v43H82V46z" fill="#e5cec6" stroke="#b69b99"/><g transform="rotate(18 145 55)"><path d="M108 21h59l17 19v51H93V40z" fill="#f8efe7" stroke="#b69b99"/><circle cx="138" cy="32" r="3" stroke="#876576"/><path d="M107 53h52m-52 5h30" stroke="#ac939b"/><path d="M107 69v10m4-10v10m3-10v10m5-10v10m2-10v10m6-10v10m4-10v10m3-10v10m6-10v10m2-10v10m5-10v10m4-10v10" stroke="#5c3b4d" stroke-width="2"/></g></g></svg>
+        </header>
+        <p id="mensagem" class="aviso" role="status" tabindex="-1" hidden></p>
+        <section id="conteudo" aria-label="Área de trabalho" aria-busy="true"><p class="carregar">Carregando estoque…</p></section>
+        <noscript>Ative o JavaScript do navegador para usar os formulários de estoque.</noscript>
+      </main>
+      <footer><span>LUME Stock</span><span>Gestão de estoque de vestuário</span></footer>
+    </div>
+  </div>
+  <dialog id="janela" aria-labelledby="titulo-janela"><div class="dialogo-cab"><div><span class="mini">LUME MODA</span><h2 id="titulo-janela">Produto</h2></div><button id="fechar" type="button" class="icone-btn" aria-label="Fechar">×</button></div><div id="campos-janela"></div></dialog>
+</body>
+</html>
